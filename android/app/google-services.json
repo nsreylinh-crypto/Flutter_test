@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577648888414",
+    "project_id": "project-pga-a4c1a",
+    "storage_bucket": "project-pga-a4c1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577648888414:android:97c15f527ec9319b3742cf",
+        "android_client_info": {
+          "package_name": "com.example.fluttertest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjlV6OtKtE9AErjJRktV0VoHoQsZ_sYJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
